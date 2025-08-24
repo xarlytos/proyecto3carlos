@@ -1,0 +1,182 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "properties": "Properties",
+    "leads": "Leads",
+    "matching": "AI Matching",
+    "valuations": "Valuations",
+    "schedule": "Schedule",
+    "publishing": "Publishing",
+    "marketing": "Marketing",
+    "contracts": "Contracts",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "title": "Sign In to InmoFlow AI",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign In",
+    "demoCredentials": "Demo Credentials",
+    "admin": "Admin: admin@inmoflow.com / demo123",
+    "agent": "Agent: agent@inmoflow.com / demo123"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search...",
+    "actions": "Actions",
+    "status": "Status",
+    "price": "Price",
+    "date": "Date",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "rooms": "Rooms",
+    "baths": "Bathrooms",
+    "area": "Area (m²)",
+    "floor": "Floor",
+    "yes": "Yes",
+    "no": "No",
+    "copy": "Copy",
+    "print": "Print",
+    "export": "Export",
+    "import": "Import",
+    "close": "Close",
+    "confirm": "Confirm"
+  },
+  "properties": {
+    "title": "Properties",
+    "newProperty": "New Property",
+    "editProperty": "Edit Property",
+    "propertyDetails": "Property Details",
+    "ref": "Reference",
+    "description": "Description",
+    "type": "Type",
+    "currency": "Currency",
+    "media": "Media",
+    "features": "Features",
+    "tags": "Tags",
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "reserved": "Reserved",
+      "sold": "Sold",
+      "rented": "Rented"
+    },
+    "types": {
+      "flat": "Apartment",
+      "house": "House",
+      "studio": "Studio",
+      "office": "Office",
+      "plot": "Plot"
+    }
+  },
+  "leads": {
+    "title": "Leads",
+    "newLead": "New Lead",
+    "pipeline": "Pipeline",
+    "budget": "Budget",
+    "source": "Source",
+    "preferences": "Preferences",
+    "note": "Notes",
+    "stages": {
+      "new": "New",
+      "qualified": "Qualified", 
+      "visiting": "Visiting",
+      "offer": "Offer",
+      "won": "Won",
+      "lost": "Lost"
+    }
+  },
+  "matching": {
+    "title": "AI Property Matching",
+    "selectLead": "Select Lead",
+    "results": "Matching Results",
+    "score": "Match Score",
+    "reasons": "Reasons",
+    "createVisit": "Schedule Visit"
+  },
+  "valuations": {
+    "title": "AI Property Valuation",
+    "getValuation": "Get Valuation",
+    "suggestedPrice": "Suggested Price",
+    "priceRange": "Price Range",
+    "comparables": "Comparable Properties",
+    "rationale": "Valuation Rationale"
+  },
+  "schedule": {
+    "title": "Visit Schedule",
+    "newVisit": "New Visit",
+    "calendar": "Calendar",
+    "exportICS": "Export to Calendar",
+    "property": "Property",
+    "lead": "Lead",
+    "when": "Date & Time",
+    "reminder": "Reminder",
+    "visitStatus": {
+      "scheduled": "Scheduled",
+      "done": "Completed",
+      "no_show": "No Show",
+      "canceled": "Canceled"
+    }
+  },
+  "publishing": {
+    "title": "Property Publishing",
+    "selectProperty": "Select Property",
+    "selectPortals": "Select Portals",
+    "publish": "Publish",
+    "status": "Publishing Status",
+    "portals": {
+      "Idealista": "Idealista",
+      "Fotocasa": "Fotocasa", 
+      "Habitaclia": "Habitaclia",
+      "OwnSite": "Own Website"
+    }
+  },
+  "marketing": {
+    "title": "Marketing Studio",
+    "generateAd": "Generate Ad",
+    "generateEmail": "Generate Email",
+    "generateReel": "Generate Reel Script",
+    "style": "Style",
+    "styles": {
+      "friendly": "Friendly",
+      "luxury": "Luxury",
+      "investor": "Investor"
+    },
+    "preview": "Preview",
+    "duration": "Duration (seconds)"
+  },
+  "contracts": {
+    "title": "Contracts",
+    "newContract": "New Contract",
+    "template": "Template",
+    "sign": "Sign Contract",
+    "signed": "Signed",
+    "signatureDate": "Signature Date"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "kpis": "Key Metrics",
+    "funnel": "Sales Funnel",
+    "activity": "Activity Chart",
+    "activeProperties": "Active Properties",
+    "newLeads": "New Leads (7 days)",
+    "visitsThisWeek": "Visits This Week",
+    "conversionRate": "Conversion Rate"
+  },
+  "settings": {
+    "title": "Settings",
+    "users": "Users",
+    "aiTemplates": "AI Templates",
+    "language": "Language",
+    "theme": "Theme",
+    "currency": "Default Currency"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "navigation": {
+    "dashboard": "Panel Principal",
+    "properties": "Propiedades",
+    "leads": "Clientes Potenciales",
+    "matching": "Matching IA",
+    "valuations": "Valoraciones",
+    "schedule": "Agenda",
+    "publishing": "Publicación",
+    "marketing": "Marketing",
+    "contracts": "Contratos",
+    "settings": "Configuración",
+    "logout": "Cerrar Sesión"
+  },
+  "auth": {
+    "title": "Acceder a InmoFlow AI",
+    "email": "Email",
+    "password": "Contraseña",
+    "signIn": "Iniciar Sesión",
+    "demoCredentials": "Credenciales de Demo",
+    "admin": "Admin: admin@inmoflow.com / demo123",
+    "agent": "Agente: agent@inmoflow.com / demo123"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Añadir",
+    "search": "Buscar...",
+    "actions": "Acciones",
+    "status": "Estado",
+    "price": "Precio",
+    "date": "Fecha",
+    "name": "Nombre",
+    "email": "Email",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "rooms": "Habitaciones",
+    "baths": "Baños",
+    "area": "Superficie (m²)",
+    "floor": "Planta",
+    "yes": "Sí",
+    "no": "No",
+    "copy": "Copiar",
+    "print": "Imprimir",
+    "export": "Exportar",
+    "import": "Importar",
+    "close": "Cerrar",
+    "confirm": "Confirmar"
+  },
+  "properties": {
+    "title": "Propiedades",
+    "newProperty": "Nueva Propiedad",
+    "editProperty": "Editar Propiedad",
+    "propertyDetails": "Detalles de la Propiedad",
+    "ref": "Referencia",
+    "description": "Descripción",
+    "type": "Tipo",
+    "currency": "Moneda",
+    "media": "Multimedia",
+    "features": "Características",
+    "tags": "Etiquetas",
+    "status": {
+      "draft": "Borrador",
+      "active": "Activa",
+      "reserved": "Reservada",
+      "sold": "Vendida",
+      "rented": "Alquilada"
+    },
+    "types": {
+      "flat": "Piso",
+      "house": "Casa",
+      "studio": "Estudio",
+      "office": "Oficina",
+      "plot": "Terreno"
+    }
+  },
+  "leads": {
+    "title": "Clientes Potenciales",
+    "newLead": "Nuevo Cliente",
+    "pipeline": "Pipeline",
+    "budget": "Presupuesto",
+    "source": "Origen",
+    "preferences": "Preferencias",
+    "note": "Notas",
+    "stages": {
+      "new": "Nuevo",
+      "qualified": "Cualificado",
+      "visiting": "Visitando",
+      "offer": "Oferta",
+      "won": "Ganado",
+      "lost": "Perdido"
+    }
+  },
+  "matching": {
+    "title": "Matching IA de Propiedades",
+    "selectLead": "Seleccionar Cliente",
+    "results": "Resultados del Matching",
+    "score": "Puntuación",
+    "reasons": "Motivos",
+    "createVisit": "Programar Visita"
+  },
+  "valuations": {
+    "title": "Valoración IA de Propiedades",
+    "getValuation": "Obtener Valoración",
+    "suggestedPrice": "Precio Sugerido",
+    "priceRange": "Rango de Precios",
+    "comparables": "Propiedades Comparables",
+    "rationale": "Justificación de la Valoración"
+  },
+  "schedule": {
+    "title": "Agenda de Visitas",
+    "newVisit": "Nueva Visita",
+    "calendar": "Calendario",
+    "exportICS": "Exportar a Calendario",
+    "property": "Propiedad",
+    "lead": "Cliente",
+    "when": "Fecha y Hora",
+    "reminder": "Recordatorio",
+    "visitStatus": {
+      "scheduled": "Programada",
+      "done": "Completada",
+      "no_show": "No se presentó",
+      "canceled": "Cancelada"
+    }
+  },
+  "publishing": {
+    "title": "Publicación de Propiedades",
+    "selectProperty": "Seleccionar Propiedad",
+    "selectPortals": "Seleccionar Portales",
+    "publish": "Publicar",
+    "status": "Estado de Publicación",
+    "portals": {
+      "Idealista": "Idealista",
+      "Fotocasa": "Fotocasa",
+      "Habitaclia": "Habitaclia", 
+      "OwnSite": "Web Propia"
+    }
+  },
+  "marketing": {
+    "title": "Estudio de Marketing",
+    "generateAd": "Generar Anuncio",
+    "generateEmail": "Generar Email",
+    "generateReel": "Generar Guion de Reel",
+    "style": "Estilo",
+    "styles": {
+      "friendly": "Amigable",
+      "luxury": "Lujo",
+      "investor": "Inversor"
+    },
+    "preview": "Vista Previa",
+    "duration": "Duración (segundos)"
+  },
+  "contracts": {
+    "title": "Contratos",
+    "newContract": "Nuevo Contrato",
+    "template": "Plantilla",
+    "sign": "Firmar Contrato",
+    "signed": "Firmado",
+    "signatureDate": "Fecha de Firma"
+  },
+  "analytics": {
+    "title": "Analíticas",
+    "kpis": "Métricas Clave",
+    "funnel": "Embudo de Ventas",
+    "activity": "Gráfico de Actividad",
+    "activeProperties": "Propiedades Activas",
+    "newLeads": "Nuevos Clientes (7 días)",
+    "visitsThisWeek": "Visitas Esta Semana",
+    "conversionRate": "Tasa de Conversión"
+  },
+  "settings": {
+    "title": "Configuración",
+    "users": "Usuarios",
+    "aiTemplates": "Plantillas IA",
+    "language": "Idioma",
+    "theme": "Tema",
+    "currency": "Moneda Por Defecto"
+  }
+}
